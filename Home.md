@@ -8,9 +8,15 @@ While work has been done to improve interoperability with Windows, it's essentia
 ## Start Here
 To get started, explore the following pages in our wiki:
 
-1. [Additional Notes](https://github.com/bexem/PlexCache/wiki/Additional-notes)
-2. [Chronos Configuration](https://github.com/bexem/PlexCache/wiki/Chronos-configuration)
-3. [Setting up Plex Cache with Python](https://github.com/bexem/PlexCache/wiki/Setting-up-Plex-Cache-with-Python)
-4. [UserScripts](https://github.com/bexem/PlexCache/wiki/UserScripts)
+### Configure the script:
+* [Setting up Plex Cache with Python](https://github.com/bexem/PlexCache/wiki/Setting-up-Plex-Cache-with-Python)
+
+### Run the plexcache script using one of this methods:
+* [Chronos Configuration](https://github.com/bexem/PlexCache/wiki/Chronos-configuration)
+* [UserScripts](https://github.com/bexem/PlexCache/wiki/UserScripts)
+* Using python directly on your system: for useful - but not specific - instructions, have look at the [UserScripts](https://github.com/bexem/PlexCache/wiki/UserScripts) and [Setting up Plex Cache with Python](https://github.com/bexem/PlexCache/wiki/Setting-up-Plex-Cache-with-Python) pages.
+
+### Notes
+* [Additional Notes](https://github.com/bexem/PlexCache/wiki/Additional-notes)
 
 I hope this wiki provides you with the information you need to fully utilize PlexCache. Enjoy your media management journey!
