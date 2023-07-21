@@ -16,9 +16,9 @@ Chronos is a powerful tool that allows you to automate script execution on your 
 
 1. Start by creating a new script within Chronos.
 1. Add triggers to determine when the script should run. Personally, I find [chron](https://crontab.guru/) to be a helpful resource for defining trigger patterns based on specific time intervals or schedules.
-1. In the Pip requirements box, enter "plexapi" to install the required dependencies for your script. Save the changes and proceed to install the pip requirements.
-1. Paste the contents of the "plexoncache.py" script into the Python script box provided by Chronos.
-1. Before proceeding, make sure to adjust the path of the "script_folder" variable in the script according to your specific setup and requirements.
+1. In the Pip requirements box, Paste the contents of the "requirements.txt" to install the required dependencies for your script. Save the changes and proceed to install the pip requirements.
+1. Paste the contents of the "plexcache.py" script into the Python script box provided by Chronos.
+1. Before proceeding, **make sure to adjust all the variables in the script according to your specific setup and requirements**.
 1. Save the script configuration once all the necessary changes have been made.
 1. Execute the script within Chronos to start its automated operation.
 
