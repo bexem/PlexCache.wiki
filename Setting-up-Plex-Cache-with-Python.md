@@ -23,14 +23,13 @@ If Python is not installed, you need to download and install it. Follow the step
 
 ### Installing Required Modules
 
-Now that Python is installed, we need to install the "plexapi" and "requests" modules. To do this, follow the steps below:
+Now that Python is installed, we need to install the required modules. To do this, follow the steps below:
 
 1. Open the Command Prompt or Terminal.
 2. Type the following command and hit enter:
    ```
-   pip install plexapi requests
+   pip install plexapi -r requirements.txt
    ```
-   This command will download and install the necessary "plexapi" and "requests" modules.
 
 ### Running the Python Script
 
@@ -40,9 +39,8 @@ Once you have installed Python and the required modules, you can run the Plex Ca
 2. Open the Command Prompt or Terminal.
 3. Type the following command and hit enter:
    ```
-   python plexcache_setup.py
+   python3 plexcache_setup.py
    ```
-   Note: In some cases, if you have both Python 2 and 3 installed on your system, you may need to use "python3" instead of "python" in the command.
 
 Executing the above command will run the Python script and initiate the Plex Cache setup process.
 
